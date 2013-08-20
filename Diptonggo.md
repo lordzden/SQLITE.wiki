@@ -1,0 +1,1 @@
+[Diptonggo](http://filipinotagalog.blogspot.com/2011/09/diptonggo-at-klaster-o-kambal-katinig.html)
