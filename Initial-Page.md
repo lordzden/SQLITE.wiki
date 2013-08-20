@@ -1,1 +1,1 @@
-[http://www.nyusongs.com/](New Songs and Lyrics)
+[New Songs and Lyrics](http://www.nyusongs.com/)
