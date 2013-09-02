@@ -1,1 +1,1 @@
-[professional cover letter](www.myresumecover.com)
+[professional cover letter](http://www.myresumecover.com/)
