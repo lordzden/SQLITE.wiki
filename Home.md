@@ -7,4 +7,4 @@
 * [Hotel Reservation System](http://jinisyssoftware.com/folio-plus/)
 * [Pagbangon Lyrics by Julie Anne San Jose](http://asknoypi.com/ask/index.php?qa=184&qa_1=pagbangon-lyrics-by-julie-anne-san-jose)
 * [Network Infrastructure Solution Provider in the Philippines](http://www.slideshare.net/JinisysSoftware/above-infranet-solutions)
-* [Cebu Gaming Alliance](http://cebugamingalliance.clicboard.com/) - ### Converging Cebuano Games Enthusiasts
+* [Cebu Gaming Alliance](http://cebugamingalliance.clicboard.com/) - **Converging Cebuano Games Enthusiasts**
