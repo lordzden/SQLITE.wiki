@@ -10,3 +10,4 @@
 * [Cebu Gaming Alliance](http://cebugamingalliance.clicboard.com/) - **Converging Cebuano Games Enthusiasts**
 * [Ayala Center Located at Cebu City](http://ayalacebu.asknoypi.com/) - The leading shopping mall in **Cebu City** Philippines
 * [Dumaguete City Forum](http://dumagueteforum.asknoypi.com/) - **Dumaguete City Forums**
+* [Above Infranet Solutions Inc](http://aboveinfranet.com/) - **Systems Integrator**
