@@ -1,1 +1,0 @@
-[Filipino Question and Answer](www.asknoypi.com)
