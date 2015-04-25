@@ -1,1 +1,0 @@
-[My Smelly Feet](http://feetsmelly.blogspot.com/)
